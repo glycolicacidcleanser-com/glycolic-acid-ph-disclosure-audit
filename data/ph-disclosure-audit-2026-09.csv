@@ -11,7 +11,7 @@ Era Organics,Glycolic Acid Peel AHA BHA Exfoliant,CLAIM_NO_NUMBER,,https://www.e
 Medix 5.5,Glycolic + Lactic Acid Exfoliating Body Wash,CLAIM_NO_NUMBER,,https://medix55.com/products/glycolic-lactic-acid,"Says ""pH Optimized"", no number"
 Replenix,Glycolic Acid 20% Resurfacing Cream,CLAIM_NO_NUMBER,,https://replenix.com/products/glycolic-acid-20-resurfacing-cream,"Says ""pH-balanced"", no number"
 L'Oreal Paris,Revitalift 10% Pure Glycolic Acid Serum,CLAIM_NO_NUMBER,,https://www.lorealparisusa.com/skin-care/exfoliant/revitalift-derm-intensives-10-pure-glycolic-acid-serum,States pH is proprietary
-Advanced Clinicals,10% Glycolic + Lactic Acid Serum,NO_PH_ON_PAGE,,https://advancedclinicals.com/products/glycolic-serum,
+Advanced Clinicals,10% Glycolic + Lactic Acid Serum,PH_PROVIDED_ON_REQUEST,3.60-4.00,https://advancedclinicals.com/products/glycolic-serum,"Not on the product page. Reply from Advanced Clinicals customer service to our email on 27/11/2026: ""The pH range of our 10% Glycolic Acid Serum is 3.60-4.00"". The reply names the 10% Glycolic Acid Serum; the brand's site lists one glycolic serum, this one."
 CeraVe,Skin Renewing Nightly Exfoliating Treatment 5% AHA,NO_PH_ON_PAGE,,https://www.cerave.com/skincare/facial-serums/skin-renewing-nightly-exfoliating-treatment,
 First Aid Beauty,Facial Radiance Pads,NO_PH_ON_PAGE,,https://www.firstaidbeauty.com/products/facial-radiance-pads-with-glycolic-lactic-acids-compostable,
 Glytone,Exfoliating Body Lotion 17.5% PFAV,NO_PH_ON_PAGE,,https://glytone.com/products/exfoliating-body-lotion,Publishes free acid value not pH
