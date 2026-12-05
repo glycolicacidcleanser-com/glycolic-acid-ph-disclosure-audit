@@ -1,20 +1,21 @@
 # Glycolic acid pH disclosure audit
 
-A dated snapshot of whether glycolic acid skincare brands publish the pH of their formulas on their own product pages. Compiled by Rodger, editor, [glycolicacidcleanser.com](https://glycolicacidcleanser.com/glycolic-acid-statistics/#disclosure-gap).
+Dated snapshots (September 2026, and a December 2026 update) of whether glycolic acid skincare brands publish the pH of their formulas on their own product pages. Compiled by Rodger, editor, [glycolicacidcleanser.com](https://glycolicacidcleanser.com/glycolic-acid-statistics/#disclosure-gap).
 
 The percentage on a glycolic acid label tells you how much glycolic acid is in the formula. How much of it is in the free, un-ionised form depends on the formula's pH, so a percentage without a pH is half the information.
 
-**Read it as a page:** [glycolicacidcleanser-com.github.io/glycolic-acid-ph-disclosure-audit](https://glycolicacidcleanser-com.github.io/glycolic-acid-ph-disclosure-audit/) (the table, the figures and the method, generated from the CSV).
+**Read the September audit as a page:** [glycolicacidcleanser-com.github.io/glycolic-acid-ph-disclosure-audit](https://glycolicacidcleanser-com.github.io/glycolic-acid-ph-disclosure-audit/) (the table, the figures and the method, generated from the September CSV).
 
 ## What is in this repository
 
 | File | What it is |
 |---|---|
+| `data/ph-disclosure-audit-2026-12.csv` | December 2026 update: one row per product listed on glycolicacidcleanser.com on 1 December 2026 (31 products, 18 brands), plus one withdrawn product (32 rows) |
 | `data/ph-disclosure-audit-2026-09.csv` | One row per brand and product audited on 5 September 2026 (31 rows) |
 | `README.md` | This file: method, columns, status codes and caveats |
-| `docs/index.html` | The same data as a web page, built by `tools/build_page.py`; do not edit by hand |
+| `docs/index.html` | The September data as a web page, built by `tools/build_page.py`; do not edit by hand |
 
-## Headline figures
+## Headline figures (September 2026)
 
 - 31 brands were tracked on 5 September 2026, each with one glycolic acid product sold on Amazon US.
 - 26 of them had a product page that could be read. Of those 26, **8 publish a numeric pH (31%)**.
@@ -23,7 +24,14 @@ The percentage on a glycolic acid label tells you how much glycolic acid is in t
 
 The five rows that are not in the 26 are excluded from the denominator: three products that are not on the brand's own site, one tracked name that is only a storefront wrapper, and one shop that had closed.
 
-## Columns
+## December 2026 update
+
+- **19 of the 31 products we list publish a numeric pH on the brand's own page.** Brand pages read 1 December 2026, with a browser that runs the page's JavaScript (one pH, Good Molecules 3.8, is only visible that way). TOUCH's site refused the re-check, so its four rows keep the 30 September 2026 reading, and each note says so.
+- ⚠️ **This is not a rise from 8 of 26.** The two files count different sets: September has one tracked product per brand; December has one row per product we list, and since 30 September 2026 our selection ranks a product whose brand publishes a pH above one that does not, so the December list leans towards disclosers by design. Compare rows for the same product, not the totals.
+- One row is a product we no longer list (`catalogue_status` = `withdrawn`): Advanced Clinicals' 10% glycolic and lactic acid serum, kept because the brand answered our pH question. It is outside the 31-product counts.
+- Extra columns in the December file: `asin` (the Amazon US listing we link), `product_type`, `catalogue_status` (`active` or `withdrawn`), `glycolic_label` (strength as the brand states it; blends are recorded as blends) and `last_read` (DD/MM/YYYY). The other columns and status codes are as below.
+
+## Columns (both files)
 
 | Column | Meaning |
 |---|---|
@@ -64,8 +72,10 @@ This is theoretical arithmetic from a stated pH, not a lab measurement. Heavily 
 
 ## Caveats
 
-- This is a snapshot from 5 September 2026. Brands change their pages, and it has not been recomputed since.
-- It covers one product per brand, not each brand's whole range.
+- The September file is a snapshot from 5 September 2026 and has not been re-scored. Brands change their pages; re-check a row before relying on it.
+- **Voibella Beauty was not "not trading".** The September row records the shop as closed; a re-read on 1 December 2026 found its Glycolic Acid Peel on sale. It stays out of the September denominator as read; the product is no longer in our list, so it has no December row.
+- The September file was amended in place after 5 September 2026: a person's first name removed from three notes (30 October 2026), and the two emailed figures above added (20 and 28 November 2026). The headline (8 of 26) did not change. The repository history shows each change.
+- The September file covers one product per brand, not each brand's whole range.
 - The set is brands selling glycolic acid products on Amazon US, not the whole market.
 - Publishing a pH range is not the same as publishing the strength: a range of pH 3.4 to 4.0 on an 8% product spans roughly 3.2% to 5.8% free acid.
 
